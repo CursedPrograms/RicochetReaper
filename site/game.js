@@ -785,13 +785,21 @@
   }
 
   // ---- controls ----
+  // the coin slot (coin.js): a coin to start, a coin to carry on
+  Cabinet.init({
+    over: function () { return started && state === "over"; },
+    idle: function () { return !started || state === "over"; },
+    resume: function () { player.lives = 1; player.inv = 3; state = "play"; }
+  });
+
   function start() {
+    if (!started && !Cabinet.pay()) return;
     if (started) return;
     started = true;
     splash.classList.add("gone");
     reset();
   }
-  function restart() { if (state === "over" && overTime > 1) reset(); }
+  function restart() { if (state === "over" && overTime > 1 && Cabinet.pay()) reset(); }
   function togglePause() {
     if (state === "play") state = "paused"; else if (state === "paused") state = "play";
   }

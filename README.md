@@ -37,6 +37,17 @@ A frantic arena shooter. You're a hooded reaper whose scythe fires a laser, and 
 - **Know your enemies.** Ghouls shamble at you; bats swoop in fast; splitters burst into three when killed; shield knights block any direct shot from the front (hit them from behind, or bounce a shot into them); witches keep their distance and throw curses (your laser burns them out of the air).
 - You have three lives; a hit throws back everything near you and breaks your chain. Clearing every fifth wave gives you a life back. The arena's pillars change every two waves.
 
+## The coin slot
+
+An Arcade Phantasm cabinet:
+
+- **C** inserts a coin. Coins are free and endless, so honest players pretend they're real money.
+- A game costs one coin to start.
+- When you run out of lives, **CONTINUE?** counts down from 10. A coin buys a life and you carry on right where
+  you were.
+- Credits carry over from one Arcade Phantasm cabinet to the next.
+- On a phone, tap **COIN**.
+
 ## Controls
 
 | | Keyboard + mouse | Keyboard only | Phone / tablet |
